@@ -1,0 +1,7 @@
+.venv/
+IEMOCAP/
+reference/
+prepared_data/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
