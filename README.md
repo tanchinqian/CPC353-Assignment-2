@@ -14,10 +14,12 @@ Session 4 selects the model, score threshold and minimum gap between events. Ses
 | Run | Window | Lookahead | Validation F1 | Test F1 |
 |---|---:|---:|---:|---:|
 | F0 | 0.2 s | 0 ms | 0.371 | 0.346 |
-| MFCC | 0.2 s | 0 ms | 0.387 | 0.359 |
-| **WavLM (selected)** | 0.2 s | 0 ms | **0.510** | **0.490** |
-| MFCC | 0.4 s | 0 ms | 0.405 | 0.361 |
-| MFCC | 0.2 s | 50 ms | 0.389 | 0.369 |
+| MFCC | 0.2 s | 0 ms | 0.349 | 0.320 |
+| **WavLM (selected)** | 0.2 s | 0 ms | **0.491** | **0.484** |
+| MFCC | 0.4 s | 0 ms | 0.389 | 0.345 |
+| MFCC | 0.2 s | 50 ms | 0.388 | 0.363 |
+
+Predicting a change every 1.00 s without using the audio scores 0.332 on validation and 0.344 on test.
 
 ## Running the notebook
 
@@ -26,7 +28,7 @@ The saved outputs came from Python 3.14 and TensorFlow 2.22.1 on an NVIDIA GPU u
 1. Place the dialogue WAV files in `IEMOCAP/Session1/dialog/wav/` through `IEMOCAP/Session5/dialog/wav/` and the matching RTTM files in `reference/`.
 2. Run the notebook from top to bottom. The first WavLM run may download [Microsoft WavLM Base](https://huggingface.co/microsoft/wavlm-base).
 
-To reuse saved features and models, start at Section 3 and skip the training cell in Section 3.1. The other cells load the five models from `prepared_data/models/`. The follow-up cell in Section 4.4 trains two extra MFCC models and saves them under new names.
+To reuse saved features and models, start at Section 3 and skip the training cell in Section 3.1. The other cells load the five models from `prepared_data/models/`. The follow-up cell in Section 4.4 trains one extra MFCC model and saves it under a new name.
 
 ## Local files
 
